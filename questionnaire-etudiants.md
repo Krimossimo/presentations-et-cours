@@ -15,6 +15,7 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Adresse e-mail (université) : karim.said
 - Année : [X] M1 &nbsp;&nbsp; [ ] M2
 - Groupe de TD (si connu) :
+- Présent au cours du 11 Décembre 2026 à 14h.
 
 ## 2. Parcours
 
